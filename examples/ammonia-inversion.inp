@@ -1,0 +1,9 @@
+# Planar ammonia, close to the inversion saddle point
+method rhf
+basis 6-31g*
+geometry
+  N 0.0    0.0    0.05
+  H 0.0    0.99   0.0
+  H 0.857 -0.495  0.0
+  H -0.857 -0.495 0.0
+end

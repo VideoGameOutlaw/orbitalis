@@ -1,0 +1,16 @@
+{
+  "name": "orbitalis-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.test.json",
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.ts",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.0",
+    "@types/node": "22.10.0",
+    "typescript": "5.9.3"
+  }
+}

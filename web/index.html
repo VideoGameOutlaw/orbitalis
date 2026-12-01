@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbitalis: a quantum chemistry notebook</title>
+<meta name="description" content="Build a small molecule, watch the Hartree-Fock iterations converge, and see its orbitals, dissociation curves and vibrations drawn in ink.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#plates">Skip to the plates</a>
+<header>
+  <h1>Orbitalis</h1>
+  <p class="lead">A notebook that solves the electrons of small molecules from first principles. Everything below is computed in this page, in the STO-3G basis, and drawn with two inks.</p>
+</header>
+<main>
+  <form id="bench" aria-labelledby="bench-h">
+    <h2 id="bench-h">The bench</h2>
+    <p class="field"><label for="preset">Specimen</label><select id="preset"></select></p>
+    <table>
+      <caption>Nuclei, in angstrom</caption>
+      <thead><tr><th scope="col">atom</th><th scope="col">x</th><th scope="col">y</th><th scope="col">z</th><th scope="col"><span class="vh">remove</span></th></tr></thead>
+      <tbody id="atoms"></tbody>
+    </table>
+    <p class="row">
+      <button type="button" id="add">Add an atom</button>
+      <label>charge <input id="charge" type="number" step="1" value="0"></label>
+      <label>multiplicity <input id="mult" type="number" step="1" min="1" value="1"></label>
+    </p>
+    <fieldset>
+      <legend>Determinant</legend>
+      <label><input type="radio" name="ref" id="rhf" checked> restricted</label>
+      <label><input type="radio" name="ref" id="uhf"> unrestricted</label>
+    </fieldset>
+    <p class="row">
+      <button type="submit" class="strong">Solve</button>
+      <button type="button" id="relax">Relax the geometry</button>
+    </p>
+    <p id="status" role="status" aria-live="polite"></p>
+    <dl id="results"></dl>
+  </form>
+  <div id="plates">
+    <section aria-labelledby="p1">
+      <h2 id="p1"><span>Plate I</span> The molecule in its cloud</h2>
+      <canvas id="c-mol" class="tall" tabindex="0" role="img" aria-label="The molecule inside a surface of constant electron density; drag or use arrow keys to turn it"></canvas>
+      <p class="row"><label><input type="checkbox" id="cloud" checked> electron density, 0.03 per cubic bohr</label></p>
+      <p class="note">Drag the drawing or use the arrow keys to turn it. The engraved lines are cuts of the surface by parallel planes and thicken where the light falls away.</p>
+    </section>
+    <section aria-labelledby="p2">
+      <h2 id="p2"><span>Plate II</span> The field becoming consistent</h2>
+      <div class="pair">
+        <canvas id="c-conv" role="img" aria-label="Residual of each iteration on a logarithmic scale"></canvas>
+        <canvas id="c-dens" role="img" aria-label="Contours of the electron density at the chosen iteration"></canvas>
+      </div>
+      <p class="row"><label class="wide">iteration <input type="range" id="iter" min="1" max="1" value="1"></label><button type="button" id="replay">Replay</button></p>
+      <p class="note" id="iter-out"></p>
+    </section>
+    <section aria-labelledby="p3">
+      <h2 id="p3"><span>Plate III</span> Orbitals</h2>
+      <div class="pair">
+        <canvas id="c-ladder" class="tall" role="img" aria-label="Ladder of orbital energies; choose one with the buttons below"></canvas>
+        <canvas id="c-orb" class="tall" tabindex="0" role="img" aria-label="The chosen orbital"></canvas>
+      </div>
+      <p class="row">
+        <button type="button" id="orb-prev">Lower</button>
+        <button type="button" id="orb-next">Higher</button>
+        <button type="button" id="orb-spin">Other spin</button>
+        <label><input type="checkbox" id="flat"> contours</label>
+      </p>
+      <p class="note"><span id="orb-out"></span>. Blue-black is the positive phase and madder the negative, at 0.06.</p>
+    </section>
+    <section aria-labelledby="p4">
+      <h2 id="p4"><span>Plate IV</span> Pulling a bond apart</h2>
+      <canvas id="c-curve" class="tall" role="img" aria-label="Energy against bond length for restricted and unrestricted Hartree-Fock and full configuration interaction"></canvas>
+      <p class="row"><label>bond <select id="bond"></select></label><label class="wide">read at <input type="range" id="reach" min="1" max="34" value="34"></label></p>
+      <p class="note" id="curve-out"></p>
+      <p class="note"><span id="curve-note"></span> The restricted determinant forces both electrons of the broken bond to share one orbital; the unrestricted one lets them part, at the price of a mixed spin.</p>
+    </section>
+    <section aria-labelledby="p5">
+      <h2 id="p5"><span>Plate V</span> Normal modes</h2>
+      <canvas id="c-mode" class="tall" tabindex="0" role="img" aria-label="Atoms moving along the chosen normal mode"></canvas>
+      <canvas id="c-spec" class="low" role="img" aria-label="Harmonic frequencies in wavenumbers"></canvas>
+      <p class="row">
+        <button type="button" id="vibrate" class="strong">Relax and find the modes</button>
+        <label>mode <select id="mode"></select></label>
+        <button type="button" id="pause">Hold still</button>
+      </p>
+      <p class="note">Harmonic frequencies from differences of analytic gradients, unscaled. Minimal-basis values run high.</p>
+    </section>
+  </div>
+</main>
+<footer><p>Written with Claude Opus 5.5 as an experiment. The full engine, in C++, is in the <a href="https://github.com/VideoGameOutlaw/orbitalis">repository</a>.</p></footer>
+</body>
+</html>

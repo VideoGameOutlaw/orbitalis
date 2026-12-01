@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" font-family="Georgia, serif" font-size="13" role="img"><title>Bond scan, 6-31g**</title><rect width="560" height="420" fill="#f6f0e0"/><text x="16" y="24" font-size="16" fill="#22304a">Bond scan, 6-31g**</text>
+<line x1="80.00" y1="360.00" x2="530.00" y2="360.00" stroke="#cdbf9c" stroke-width="0.60"/>
+<text x="74.00" y="364.00" text-anchor="end" fill="#22304a">-1.164</text>
+<text x="80.00" y="378.00" text-anchor="middle" fill="#22304a">0.40</text>
+<line x1="80.00" y1="282.50" x2="530.00" y2="282.50" stroke="#cdbf9c" stroke-width="0.60"/>
+<text x="74.00" y="286.50" text-anchor="end" fill="#22304a">-1.066</text>
+<text x="192.50" y="378.00" text-anchor="middle" fill="#22304a">1.30</text>
+<line x1="80.00" y1="205.00" x2="530.00" y2="205.00" stroke="#cdbf9c" stroke-width="0.60"/>
+<text x="74.00" y="209.00" text-anchor="end" fill="#22304a">-0.967</text>
+<text x="305.00" y="378.00" text-anchor="middle" fill="#22304a">2.20</text>
+<line x1="80.00" y1="127.50" x2="530.00" y2="127.50" stroke="#cdbf9c" stroke-width="0.60"/>
+<text x="74.00" y="131.50" text-anchor="end" fill="#22304a">-0.869</text>
+<text x="417.50" y="378.00" text-anchor="middle" fill="#22304a">3.10</text>
+<line x1="80.00" y1="50.00" x2="530.00" y2="50.00" stroke="#cdbf9c" stroke-width="0.60"/>
+<text x="74.00" y="54.00" text-anchor="end" fill="#22304a">-0.770</text>
+<text x="530.00" y="378.00" text-anchor="middle" fill="#22304a">4.00</text>
+<path d="M80.0 180.5L95.5 292.8L111.0 329.1L126.6 333.1L142.1 322.7L157.6 305.9L173.1 286.4L188.6 266.2L204.1 246.4L219.7 227.5L235.2 209.8L250.7 193.2L266.2 177.9L281.7 163.7L297.2 150.6L312.8 138.6L328.3 127.6L343.8 117.5L359.3 108.3L374.8 100.0L390.3 92.3L405.9 85.4L421.4 79.1L436.9 73.5L452.4 68.4L467.9 63.9L483.4 59.8L499.0 56.2L514.5 52.9L530.0 50.0" fill="none" stroke="#22304a" stroke-width="2"/>
+<text x="524.00" y="66.00" text-anchor="end" fill="#22304a">rhf</text>
+<path d="M80.0 180.5L95.5 292.8L111.0 329.1L126.6 333.1L142.1 322.7L157.6 305.9L173.1 286.4L188.6 267.2L204.1 253.8L219.7 245.0L235.2 239.3L250.7 235.5L266.2 233.0L281.7 231.3L297.2 230.2L312.8 229.5L328.3 229.0L343.8 228.6L359.3 228.4L374.8 228.3L390.3 228.2L405.9 228.1L421.4 228.1L436.9 228.0L452.4 228.0L467.9 228.0L483.4 228.0L499.0 228.0L514.5 227.9L530.0 227.9" fill="none" stroke="#a3342f" stroke-width="2"/>
+<text x="524.00" y="84.00" text-anchor="end" fill="#a3342f">uhf</text>
+<path d="M80.0 205.3L95.5 318.2L111.0 355.1L126.6 360.0L142.1 350.8L157.6 335.7L173.1 318.9L188.6 302.4L204.1 287.3L219.7 274.1L235.2 263.1L250.7 254.2L266.2 247.2L281.7 241.9L297.2 237.9L312.8 234.9L328.3 232.8L343.8 231.3L359.3 230.3L374.8 229.5L390.3 229.0L405.9 228.7L421.4 228.5L436.9 228.3L452.4 228.2L467.9 228.1L483.4 228.0L499.0 228.0L514.5 228.0L530.0 228.0" fill="none" stroke="#3f6b4f" stroke-width="2"/>
+<text x="524.00" y="102.00" text-anchor="end" fill="#3f6b4f">fci</text>
+<text x="280.00" y="406.00" text-anchor="middle" fill="#22304a">distance / angstrom</text>
+</svg>

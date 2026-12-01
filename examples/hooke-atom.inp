@@ -1,0 +1,36 @@
+# Two electrons in a parabolic well with omega = 1/2: the exact energy is 2.
+# The ghost atom carries an even-tempered basis and no nucleus.
+method fci
+charge -2
+harmonic 0.5
+geometry
+  @He 0 0 0
+end
+basis_data
+He 0
+S 1 1.0
+ 0.09 1.0
+S 1 1.0
+ 0.16 1.0
+S 1 1.0
+ 0.25 1.0
+S 1 1.0
+ 0.60 1.0
+S 1 1.0
+ 1.80 1.0
+S 1 1.0
+ 6.00 1.0
+P 1 1.0
+ 0.20 1.0
+P 1 1.0
+ 0.40 1.0
+P 1 1.0
+ 1.20 1.0
+D 1 1.0
+ 0.25 1.0
+D 1 1.0
+ 0.70 1.0
+F 1 1.0
+ 0.35 1.0
+****
+end

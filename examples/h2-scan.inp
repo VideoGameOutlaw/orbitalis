@@ -1,0 +1,8 @@
+# Dissociation of H2: RHF and UHF part company, FCI is exact in the basis
+methods rhf uhf fci
+basis 6-31g**
+geometry
+  H 0 0 0
+  H 0 0 0.74
+end
+scan bond 1 2 0.4 4.0 30

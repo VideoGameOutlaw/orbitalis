@@ -1,0 +1,9 @@
+method b3lyp
+basis 6-31g*
+grid fine
+geometry
+  C 0 0 0
+  O 0 0 1.2065
+  H 0 0.938 -0.58
+  H 0 -0.938 -0.58
+end
